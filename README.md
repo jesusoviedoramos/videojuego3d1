@@ -2,7 +2,7 @@
 
 ## Descripción del proyecto
 
-Sky Ball Adventure es un videojuego desarrollado en Unity 3D. El jugador controla una pelota que debe desplazarse por plataformas,
+THE ADVENTURE OF THE BALL IN THE SKY es un videojuego desarrollado en Unity 3D. El jugador controla una pelota que debe desplazarse por plataformas,
 recolectando monedas hasta completar el nivel.
 
 El objetivo principal es conseguir las 12 monedas sin caer del escenario.
